@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS Básico - Parte 3</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            transition: background 0.5s;
+        }
+
+        .exercicio {
+            border: 1px solid #ccc;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            background-color: #f9f9f9;
+        }
+
+        button {
+            margin: 5px;
+            padding: 5px 10px;
+            cursor: pointer;
+        }
+
+        .msg-sucesso {
+            color: green;
+            font-weight: bold;
+        }
+
+        .msg-erro {
+            color: red;
+            font-weight: bold;
+        }
+
+        .destaque {
+            color: blue;
+            font-size: 30px;
+            background: yellow;
+        }
+
+        #imgExe05 {
+            width: 150px;
+            height: 150px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>JS Básico - Parte 3</h1>
+
+    <div class="exercicio">
+        <h2>Exercício 01</h2>
+        <p>Criar um botão que mostre uma mensagem de saudação.</p>
+        <input type="text" id="txtExe01" placeholder="Digite seu nome">
+        <button onclick="mostraMsg()">Clique Aqui</button>
+        <p id="pExe01"></p>
+    </div>
+
+    <div class="exercicio">
+        <h2>Exercício 02</h2>
+        <p>Alterar o estilo de um texto ao clicar em um botão.</p>
+        <p id="pExe02">O segredo da vida não é ter tudo o que ama, mas amar tudo o que tem!</p>
+        <button id="btnExe02" onclick="trocaEstilo()">Troca Estilo</button>
+    </div>
+
+    <div class="exercicio">
+        <h2>Exercício 03</h2>
+        <p>Clique no botão para alterar a cor da página.</p>
+        <button onclick="trocaCor('red')">Vermelho</button>
+        <button onclick="trocaCor('blue')">Azul</button>
+        <button onclick="trocaCor('green')">Verde</button>
+        <button onclick="trocaCor('')">Original</button>
+    </div>
+
+    <div class="exercicio">
+        <h2>Exercício 04</h2>
+        <p>Cria e remove parágrafos utilizando DOM.</p>
+        <button onclick="addParagrafo()">Cria Novo Parágrafo</button>
+        <button onclick="removeParagrafo()">Remove Último Parágrafo</button>
+        <div id="conteudo"></div>
+    </div>
+
+    <div class="exercicio">
+        <h2>Exercício 05</h2>
+        <p>Mostra e esconde uma imagem.</p>
+        <button onclick="mostraImg()">Mostra Imagem</button>
+        <button onclick="escondeImg()">Esconde Imagem</button><br><br>
+        <img id="imgExe05" src="https://via.placeholder.com/150" alt="Imagem Exemplo" style="display: none;">
+    </div>
+
+    <div class="exercicio">
+        <h2>Exercício 06</h2>
+        <p>Troca a imagem baseada na seleção.</p>
+        <select id="selectExe06" onchange="trocaImg(this.value)">
+            <option value="">Escolha o Tipo de Veículo</option>
+            <option value="Bicicleta">Bicicleta</option>
+            <option value="Carro">Carro</option>
+            <option value="Moto">Moto</option>
+            <option value="Ônibus">Ônibus</option>
+        </select><br><br>
+        <img id="imgExe06" src="https://via.placeholder.com/150" alt="Veículo">
+    </div>
+
+    <script src="robot.js"></script>
+</body>
+</html>
